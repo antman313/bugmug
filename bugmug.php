@@ -142,7 +142,7 @@ function bugmug_admin_assets(){
 	$screen = get_current_screen(); if (!$screen) return;
 	$is_bugmug = ($screen->post_type===BUGMUG_CPT) || ($screen->id==='bugmug_page_bugmug-settings') || ($screen->id==='edit-'.BUGMUG_CPT);
 	if ($is_bugmug) {
-		wp_enqueue_style('bugmug-admin', trailingslashit(BUGMUG_URL).'css/admin.css', [], BUGMUG_VER);
+		wp_enqueue_style('bugmug-admin', trailingslashit(BUGMUG_URL).'css/styles.css', [], BUGMUG_VER);
 	}
 }
 

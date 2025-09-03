@@ -1,7 +1,6 @@
 .DS_Store
 .vscode/
 .idea/
-node_modules/
 vendor/
 build/*.zip
 build/
@@ -9,3 +8,4 @@ sicherungen/
 *.zip
 ideas.txt
 readme.txt
+commit.txt
