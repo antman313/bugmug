@@ -3,7 +3,7 @@
 Plugin Name: BugMug – Issue Tracker (MVP, Procedural)
 Description: Leichter Issue‑Tracker für WordPress (ohne eigene DB‑Tabellen). Meldungen als CPT, Status/Prio/Ergebnis/Typ als Taxonomien, Classic Editor, Frontend‑Formular & Liste, REST‑API, E‑Mail, einfacher GitHub‑Updater, eigener Admin‑Header.
 Version: 0.1.1
-Author: Andreas Grzybowski & ChatGPT
+Author: Andreas Grzybowski @ codekeks.de
 Text Domain: bugmug
 Domain Path: /languages
 */
